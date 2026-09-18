@@ -59,7 +59,7 @@ This is a web-based university certificate generation tool that allows users to 
     * **在线体验**: [https://university.gujiangjiang.cloudns.club/](https://university.gujiangjiang.cloudns.club/)
     * **本地运行**:
         ```bash
-        git clone [https://github.com/gujiangjiang/University_Certificate_Generation_System.git](https://github.com/gujiangjiang/University_Certificate_Generation_System.git)
+        git clone https://github.com/gujiangjiang/University_Certificate_Generation_System.git
         ```
         然后直接用浏览器打开项目根目录下的 `index.html` 文件。
 
